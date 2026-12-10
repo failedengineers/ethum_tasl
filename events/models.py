@@ -5,7 +5,7 @@ from django.db import models
 
 
 class Event(models.Model):
-    id = models.CharField(max_length=100, primary_key=True)
+    
     type = models.CharField(max_length=100)
     payload = models.JSONField()
 
