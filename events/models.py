@@ -5,7 +5,7 @@ from django.db import models
 
 
 class Event(models.Model):
-    
+    eid=models.CharField(max_length=100,primary_key=True)
     type = models.CharField(max_length=100)
     payload = models.JSONField()
 
@@ -16,4 +16,4 @@ class Event(models.Model):
     created_at = models.DateTimeField(auto_now_add=True)
 
     def __str__(self):
-        return f'{self.id}-{self.type}'
+        return f'{self.eid}-{self.type}'

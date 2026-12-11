@@ -7,10 +7,12 @@ class EventSerializer(serializers.ModelSerializer):
 
     class Meta:
         model = Event
-        fields = ["id", "type", "payload", "status",
+        fields = ["eid", "type", "payload", "status",
                   "attempt_count", "last_error"]
 
-    def validate_id(self, value):
+        eid = serializers.CharField(validators=[])
+
+    def validate_eid(self, value):
         if not value.strip():
             raise serializers.ValidationError("ID cannot be empty")
         return value
