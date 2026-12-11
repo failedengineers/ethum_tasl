@@ -1,3 +1,5 @@
+<img width="672" height="470" alt="Screenshot 2026-12-11 154243" src="https://github.com/user-attachments/assets/407ab697-fb8a-4846-9fe3-602d8d2b51fe" />
+<img width="985" height="271" alt="Screenshot 2026-12-11 154248" src="https://github.com/user-attachments/assets/2e8805cb-801c-497d-a199-ad35a7b172d8" />
 
 ### Task 1
 Run:
