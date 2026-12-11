@@ -21,13 +21,13 @@ class Command(BaseCommand):
                 time.sleep(2)
                 continue
 
-            self.stdout.write(f"\nProcessing event: {event.id}")
+            self.stdout.write(f"\nProcessing event: {event.eid}")
 
             while event.attempt_count < 5:
                 event.attempt_count += 1
 
                 self.stdout.write(
-                    f"Attempt {event.attempt_count}/5 for {event.id}"
+                    f"Attempt {event.attempt_count}/5 for {event.eid}"
                 )
 
                 try:
@@ -43,7 +43,7 @@ class Command(BaseCommand):
 
                     self.stdout.write(
                         self.style.SUCCESS(
-                            f"SUCCESS: Event {event.id} delivered!"
+                            f"SUCCESS: Event {event.eid} delivered!"
                         )
                     )
                     break
@@ -65,7 +65,7 @@ class Command(BaseCommand):
                     if event.status == "failed":
                         self.stdout.write(
                             self.style.ERROR(
-                                f"Event {event.id} permanently failed after 5 attempts."
+                                f"Event {event.eid} permanently failed after 5 attempts."
                             )
                         )
                     else:
